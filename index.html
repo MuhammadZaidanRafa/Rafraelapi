@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Belajar API</title>
+</head>
+<body>
+
+    <h1>Daftar Users</h1>
+
+    <button onclick="ambilData()">Ambil Data</button>
+
+    <ul id="hasil"></ul>
+
+    <script>
+        async function ambilData() {
+            const response = await fetch("https://muhammadzaidanrafa.github.io/Rafraelapi/users.json");
+            const data = await response.json();
+
+            const hasil = document.getElementById("hasil");
+
+    hasil.innerHTML = `
+        <li>
+            <b>Nama:</b> ${data.nama}<br>
+            <b>Umur:</b> ${data.umur}<br>
+            <b>Email:</b> ${data.email}
+        </li>
+    `;
+}
+    </script>
+
+</body>
+</html>
