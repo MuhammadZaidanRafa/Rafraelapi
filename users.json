@@ -1,0 +1,15 @@
+{
+  "id": 101,
+  "nama": "Rafael",
+  "umur": 20,
+  "email": "rafael@example.com",
+  "alamat": {
+    "kota": "Sidoarjo",
+    "provinsi": "Jawa Timur"
+  },
+  "hobi": [
+    "Coding",
+    "Sepak Bola",
+    "Gaming"
+  ]
+}
